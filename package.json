@@ -4,7 +4,7 @@
   "description": "",
   "type": "module",
   "scripts": {
-    "send": "doppler run -- tsx send.ts",
+    "send": "doppler run -- tsx src/index.ts",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
   },
