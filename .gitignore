@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Doppler writes this locally when you run `doppler setup`
+.doppler/
+
+# Never commit any local env files
+.env
+.env.*
